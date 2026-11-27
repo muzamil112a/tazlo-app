@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/1-splash.png" width="180" alt="Tazlo logo" />
+<img src="screenshots/logo.png" width="110" alt="Tazlo logo" />
 
 # Tazlo
 
